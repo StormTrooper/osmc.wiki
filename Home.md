@@ -1,1 +1,1 @@
-Welcome to the osmc wiki!
+Welcome to the osmc nightly wiki!
