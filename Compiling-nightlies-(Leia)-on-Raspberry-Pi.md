@@ -24,7 +24,7 @@ git config user.email "johndoe@example.com"
 exit
 make rbp2
 
-**Building rbp1 Image **
+**Building rbp1 Image**
 
 cd osmc/package/mediacenter-next-osmc/
 make rbp1
