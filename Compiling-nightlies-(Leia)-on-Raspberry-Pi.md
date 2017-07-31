@@ -7,7 +7,7 @@ Add deb http://apt.osmc.tv jessie-devel main
 sudo apt-get update
 sudo apt-get dist-upgrade
 
-**Building rbp2 Image ** 
+**Building rbp2 Image**
 
 cd osmc/package/mediacenter-next-osmc/
 make rbp2
