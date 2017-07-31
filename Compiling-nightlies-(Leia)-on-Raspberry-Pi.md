@@ -61,4 +61,4 @@ git config user.email "johndoe@example.com"
 
 exit
 
-make rbp2
+make rbp1
