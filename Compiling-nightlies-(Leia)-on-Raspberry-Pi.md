@@ -1,0 +1,34 @@
+Install latest stable OSMC from https://osmc.tv/download/
+
+sudo apt-get install make git
+git clone http://github.com/Stormtrooper/osmc -b gmc-18
+edit /etc/apt/sources.lst
+Add deb http://apt.osmc.tv jessie-devel main
+sudo apt-get update
+sudo apt-get dist-upgrade
+	  
+cd osmc/package/mediacenter-next-osmc/
+make rbp2
+
+Fail on FMT Missing
+sudo chroot /opt/osmc-tc/armv7-toolchain-osmc/
+cd /mnt/package/mediacenter-next-osmc/src/xbmc-xxxxxx
+make -C tools/depends/target/libfmt PREFIX=/usr/local
+apt-get install swig3.0
+cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so
+git config user.name "John Doe"
+git config user.email "johndoe@example.com"
+exit
+make rbp2
+
+
+make rbp1
+
+Fail on FMT Missing
+sudo chroot /opt/osmc-tc/armv6l-toolchain-osmc/
+cd /mnt/package/mediacenter-next-osmc/src/xbmc-xxxxxx
+make -C tools/depends/target/libfmt PREFIX=/usr/local
+apt-get install swig3.0
+cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so
+git config user.name "John Doe"
+git config user.email "johndoe@example.com"
