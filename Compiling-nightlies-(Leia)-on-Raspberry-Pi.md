@@ -1,11 +1,15 @@
 Install latest stable OSMC from https://osmc.tv/download/
 
--sudo apt-get install make git
--git clone http://github.com/Stormtrooper/osmc -b gmc-18
+sudo apt-get install make git
+
+git clone http://github.com/Stormtrooper/osmc -b gmc-18
 
 edit /etc/apt/sources.lst
+
 Add deb http://apt.osmc.tv jessie-devel main
+
 sudo apt-get update
+
 sudo apt-get dist-upgrade
 
 **Building rbp2 Image**
