@@ -18,7 +18,7 @@ Add deb http://apt.osmc.tv jessie-devel main
 
 `make rbp2`
 
-Build will fail complaining about FMT Missing. You will need to build MFT:
+Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `sudo chroot /opt/osmc-tc/armv7-toolchain-osmc/`
 
@@ -44,7 +44,7 @@ Build will fail complaining about FMT Missing. You will need to build MFT:
 
 `make rbp1`
 
-Build will fail complaining about FMT Missing. You will need to build MFT:
+Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `sudo chroot /opt/osmc-tc/armv6l-toolchain-osmc/`
 
