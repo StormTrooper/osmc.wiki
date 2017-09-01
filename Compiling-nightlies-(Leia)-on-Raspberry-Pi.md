@@ -15,6 +15,7 @@ sudo apt-get dist-upgrade
 **Building rbp2 Image**
 
 cd osmc/package/mediacenter-next-osmc/
+
 make rbp2
 
 Build will fail complaining about FMT Missing. You will need to build MFT:
