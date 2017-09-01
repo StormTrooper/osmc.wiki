@@ -1,6 +1,6 @@
 Install latest stable OSMC from https://osmc.tv/download/
 
-`sudo apt-get install make git
+`sudo apt-get install make git`
 
 `git clone http://github.com/Stormtrooper/osmc -b gmc-18
 
