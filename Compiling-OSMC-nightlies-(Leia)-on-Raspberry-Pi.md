@@ -4,7 +4,7 @@ Install latest stable OSMC from https://osmc.tv/download/
 
 `git clone http://github.com/Stormtrooper/osmc -b gmc-18`
 
-edit /etc/apt/sources.lst
+`sudo nano /etc/apt/sources.list
 
 Add deb http://apt.osmc.tv jessie-devel main
 
