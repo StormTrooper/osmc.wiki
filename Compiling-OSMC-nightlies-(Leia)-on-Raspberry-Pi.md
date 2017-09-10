@@ -6,7 +6,8 @@ Install latest stable OSMC from https://osmc.tv/download/
 
 `sudo nano /etc/apt/sources.list`
 
-Add deb http://apt.osmc.tv jessie-devel main
+Add:
+deb http://apt.osmc.tv jessie-devel main
 
 `sudo apt-get update`
 
