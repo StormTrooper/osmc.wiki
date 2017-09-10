@@ -28,8 +28,6 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
-`apt-get install swig3.0`
-
 `cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
 `git config user.name "John Doe"`
@@ -53,8 +51,6 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 `cd /mnt/package/mediacenter-next-osmc/src/xbmc-xxxxxx`
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
-
-`apt-get install swig3.0`
 
 `cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
