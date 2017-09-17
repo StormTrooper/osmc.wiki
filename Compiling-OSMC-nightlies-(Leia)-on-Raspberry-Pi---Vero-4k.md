@@ -30,9 +30,9 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
-`git config user.name "John Doe"`
+`git config --global user.name "John Doe"`
 
-`git config user.email "johndoe@example.com"`
+`git config --global user.email "johndoe@example.com"`
 
 `exit`
 
@@ -54,9 +54,9 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
-`git config user.name "John Doe"`
+`git config --global user.name "John Doe"`
 
-`git config user.email "johndoe@example.com"`
+`git config --global user.email "johndoe@example.com"`
 
 `exit`
 
