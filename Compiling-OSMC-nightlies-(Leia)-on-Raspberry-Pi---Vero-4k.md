@@ -28,7 +28,7 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
-`cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
+`cp /usr/lib/jvm/java-8-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
 `git config --global user.name "John Doe"`
 
@@ -52,7 +52,7 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
-`cp /usr/lib/jvm/java-7-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
+`cp /usr/lib/jvm/java-8-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
 `git config --global user.name "John Doe"`
 
