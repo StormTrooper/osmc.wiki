@@ -1,14 +1,22 @@
-Install latest stable OSMC from https://osmc.tv/download/
+For the latest nightlies you will first need to upgrade to stretch:
+
+https://discourse.osmc.tv/t/testing-osmc-images-for-debian-stretch/55016
+
+Once upgraded then install dependencies for building:
 
 `sudo apt-get install make git`
 
+Clone git:
+
 `git clone http://github.com/Stormtrooper/osmc -b gmc-18`
+
+Update source list:
 
 `sudo nano /etc/apt/sources.list`
 
 Add:
 
-deb http://apt.osmc.tv jessie-devel main
+deb http://apt.osmc.tv stretch-devel main
 
 `sudo apt-get update`
 
