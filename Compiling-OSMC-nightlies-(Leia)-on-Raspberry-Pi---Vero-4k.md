@@ -14,11 +14,12 @@ deb http://apt.osmc.tv jessie-devel main
 
 `sudo apt-get dist-upgrade`
 
-**Building rbp2 Image**
+**Building rbp2/Vero2/Vero3 Image**
 
 `cd osmc/package/mediacenter-next-osmc/`
 
 `make rbp2`
+(Or make vero2, make vero3)
 
 Build will fail complaining about FMT Missing. You will need to build FMT:
 
