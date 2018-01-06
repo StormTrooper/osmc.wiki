@@ -37,6 +37,8 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
+The following steps also need to be performed otherwise the builds will fail:
+
 `cp /usr/lib/jvm/java-8-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
 `git config --global user.name "John Doe"`
@@ -44,6 +46,8 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 `git config --global user.email "johndoe@example.com"`
 
 `exit`
+
+Then try rebuilding:
 
 `make rbp2`
 
@@ -61,6 +65,8 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
+The following steps also need to be performed otherwise the builds will fail:
+
 `cp /usr/lib/jvm/java-8-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
 
 `git config --global user.name "John Doe"`
@@ -68,5 +74,7 @@ Build will fail complaining about FMT Missing. You will need to build FMT:
 `git config --global user.email "johndoe@example.com"`
 
 `exit`
+
+Then try rebuilding:
 
 `make rbp1`
