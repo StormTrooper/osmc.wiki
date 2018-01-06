@@ -10,13 +10,15 @@ Clone git:
 
 `git clone http://github.com/Stormtrooper/osmc -b gmc-18`
 
-Update source list:
+Update source list. Edit
 
 `sudo nano /etc/apt/sources.list`
 
-Add:
+And add:
 
-deb http://apt.osmc.tv stretch-devel main
+> deb http://apt.osmc.tv stretch-devel main
+
+Then run update:
 
 `sudo apt-get update`
 
@@ -29,11 +31,12 @@ deb http://apt.osmc.tv stretch-devel main
 `make rbp2`
 (Or make vero2, make vero3)
 
-Build will fail complaining about FMT Missing. You will need to build FMT:
+Build will fail complaining about FMT Missing. You will need to build FMT (This is only required once off, or or when toolchain is purged)
 
 `sudo chroot /opt/osmc-tc/armv7-toolchain-osmc/`
 
 `cd /mnt/package/mediacenter-next-osmc/src/xbmc-xxxxxx`
+(Where xxx is the commit version)
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
@@ -57,11 +60,12 @@ Then try rebuilding:
 
 `make rbp1`
 
-Build will fail complaining about FMT Missing. You will need to build FMT:
+Build will fail complaining about FMT Missing. You will need to build FMT (This is only required once off, or or when toolchain is purged)
 
 `sudo chroot /opt/osmc-tc/armv6l-toolchain-osmc/`
 
 `cd /mnt/package/mediacenter-next-osmc/src/xbmc-xxxxxx`
+(Where xxx is the commit version)
 
 `make -C tools/depends/target/libfmt PREFIX=/usr/local`
 
