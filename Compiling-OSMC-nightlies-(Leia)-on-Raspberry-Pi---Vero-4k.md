@@ -29,10 +29,12 @@ Then run update:
 `cd osmc/package/mediacenter-next-osmc/`
 
 rbp2/rbp3:
-
 `make rbp2`
 
+Vero 2:
 `make vero2`
+
+Vero 4K:
 `make vero3`
 
 
