@@ -56,6 +56,7 @@ Then try rebuilding:
 
 `make rbp1`
 
+<!--
 The build will fail complaining about libjli.so missing. Perform the following steps:
 
 `sudo chroot /opt/osmc-tc/armv6l-toolchain-osmc/`
@@ -70,4 +71,4 @@ The build will fail complaining about libjli.so missing. Perform the following s
 
 Then try rebuilding:
 
-`make rbp1`
+`make rbp1` -->
