@@ -31,8 +31,10 @@ Then run update:
 `make rbp2`
 (Or make vero2, make vero3)
 
+<!--
 The build will fail complaining about libjli.so missing. Perform the following steps:
 
+-->
 `sudo chroot /opt/osmc-tc/armv7-toolchain-osmc/`
 
 `cp /usr/lib/jvm/java-8-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
