@@ -28,8 +28,12 @@ Then run update:
 
 `cd osmc/package/mediacenter-next-osmc/`
 
+rbp2/rbp3:
 `make rbp2`
-(Or make vero2, make vero3)
+
+`make vero2`
+`make vero3`
+
 
 <!--
 The build will fail complaining about libjli.so missing. Perform the following steps:
