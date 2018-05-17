@@ -34,7 +34,7 @@ Then run update:
 <!--
 The build will fail complaining about libjli.so missing. Perform the following steps:
 
--->
+
 `sudo chroot /opt/osmc-tc/armv7-toolchain-osmc/`
 
 `cp /usr/lib/jvm/java-8-openjdk-armhf/jre/lib/arm/jli/libjli.so /usr/lib/libjli.so`
@@ -48,6 +48,7 @@ The build will fail complaining about libjli.so missing. Perform the following s
 Then try rebuilding:
 
 `make rbp2`
+-->
 
 **Building rbp1 Image**
 
